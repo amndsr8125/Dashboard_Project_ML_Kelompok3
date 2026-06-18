@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Prediksi Resign Karyawan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Dashboard Prediksi Resign Karyawan</h1>
+    </header>
+
+    <div class="menu">
+        <button onclick="showContent('attrition')">Distribusi Attrition</button>
+        <button onclick="showContent('confusion')">Confusion Matrix</button>
+        <button onclick="showContent('tree')">Decision Tree</button>
+    </div>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>Total Data</h3>
+            <p>1470</p>
+        </div>
+
+        <div class="card">
+            <h3>Resign</h3>
+            <p>237</p>
+        </div>
+
+        <div class="card">
+            <h3>Tidak Resign</h3>
+            <p>1233</p>
+        </div>
+
+        <div class="card">
+            <h3>Akurasi</h3>
+            <p>84.69%</p>
+        </div>
+    </div>
+
+    <div class="content">
+
+        <div id="attrition" class="section active">
+            <h2>Distribusi Attrition Karyawan</h2>
+            <img src="1.png" alt="Distribusi Attrition">
+        </div>
+
+        <div id="confusion" class="section">
+            <h2>Confusion Matrix</h2>
+            <img src="2.png" alt="Confusion Matrix">
+        </div>
+
+        <div id="tree" class="section">
+            <h2>Visual Decision Tree</h2>
+            <img src="3.png" alt="Decision Tree">
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
